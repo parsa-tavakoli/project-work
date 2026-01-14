@@ -256,4 +256,9 @@ View results in `src/test_results.md`.
 
 ## Disclaimer
 
-This project was developed with the assistance of AI tools (including code generation, optimization suggestions, and documentation). The core algorithm design, implementation logic, and problem-solving approach were guided by AI assistance to explore optimization strategies and implement the solution efficiently. However, the original idea and conceptual approach belong to the author. All code has been reviewed, tested, and validated for correctness and performance.
+This project was developed with the assistance of AI tools, including code generation, optimization 
+suggestions, and documentation support. The core algorithmic ideas and conceptual approach were 
+gathered through consultation with student  Ali Bavifard  s339414  . While AI assistance was used 
+throughout the development process, all code has been reviewed, tested, and validated for correctness 
+and performance by the author. The implementation logic, design decisions, and final solution represent a 
+collaborative effort between the author, AI tools, and peer consultation.
