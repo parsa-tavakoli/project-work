@@ -93,14 +93,14 @@ flowchart TD
 
 ## Key Features
 
-### ✅ Advantages
+###  Advantages
 1. **Significant Cost Reduction**: Average 88.84% improvement over baseline
 2. **Adaptive Strategy**: Adjusts behavior based on problem parameters (α, β)
 3. **Scalability**: Handles problems from 20-100+ cities efficiently
 4. **Robustness**: Works well across diverse parameter ranges
 5. **Guaranteed Progress**: Never gets stuck in loops
 
-### 📊 Performance Highlights
+###  Performance Highlights
 - **100% success rate**: Beats baseline in all test cases
 - **Best for high β**: 99.56% average improvement when β ≥ 1.5
 - **Scales well**: Better performance on larger problems (≥50 cities)
